@@ -1,0 +1,7 @@
+.venv/
+.agents/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+server.log
+server.err
